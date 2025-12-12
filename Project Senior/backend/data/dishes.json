@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken Basil Stir-fry",
+    "description": "Spicy Thai basil chicken with rice",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Pad_krapow_gai_basil_chicken.jpg/640px-Pad_krapow_gai_basil_chicken.jpg",
+    "tags": ["spicy", "chicken", "thai"]
+  },
+  {
+    "id": 2,
+    "name": "Tom Yum Goong",
+    "description": "Spicy shrimp soup",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Tom_yum_kung_at_home.jpg/640px-Tom_yum_kung_at_home.jpg",
+    "tags": ["soup", "shrimp", "spicy"]
+  },
+  {
+    "id": 3,
+    "name": "Som Tum",
+    "description": "Green papaya salad",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Som_tam_thai.jpg/640px-Som_tam_thai.jpg",
+    "tags": ["salad", "spicy", "healthy"]
+  },
+  {
+    "id": 4,
+    "name": "Pad Thai",
+    "description": "Stir-fried rice noodles",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Pad_Thai_2.jpg/640px-Pad_Thai_2.jpg",
+    "tags": ["noodles", "shrimp", "sweet"]
+  }
+]
